@@ -1,0 +1,28 @@
+# Sistema de Punto de Venta - Los Guisos 🍲
+
+Este es un sistema de punto de venta portátil y ligero desarrollado en **Python** utilizando **Tkinter** para la interfaz gráfica y **SQLite** para la gestión local de la base de datos. Está diseñado específicamente para la administración de inventario, registro de ventas y actualización de platillos/guisados en tiempo real.
+
+El proyecto cuenta con dos configuraciones independientes según la terminal de trabajo: **Barra** (para el registro rápido de ventas) y **Administrador** (para el control de base de datos, precios e inventario).
+
+---
+
+## 🚀 Características Principales
+
+* **Interfaz Gráfica Intuitiva:** Desarrollada con Tkinter, optimizada para pantallas de servicio rápido.
+* **Base de Datos Local:** Gestión rápida y eficiente de productos a través de SQLite (`punto_venta.db`).
+* **Estructura Modular:** Código limpio separado por responsabilidades (`db_manager`, `registro`, `popups`).
+* **Portabilidad:** Configurado para ejecutarse de manera local o directamente desde una unidad de almacenamiento externo (USB).
+
+---
+
+## 📁 Estructura del Proyecto
+
+```text
+punto-de-venta/
+│
+├── main.py              # Punto de entrada principal del sistema
+├── db_manager.py       # Conexión, inicialización y consultas a la base de datos SQL
+├── registro.py         # Lógica de la interfaz gráfica y flujo de ventas (PC Barra / Admin)
+├── popups.py           # Ventanas emergentes para alertas, confirmaciones y edición
+├── punto_venta.db      # Base de datos SQLite (Generada automáticamente al iniciar)
+└── README.md           # Documentación del proyecto
